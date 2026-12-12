@@ -1,0 +1,374 @@
+{
+  "source": {
+    "dataset": "CFPB Consumer Complaint Database - CCDB Export 21 August 2026",
+    "file": "data/CCDB_Export_21_August_2026.zip -> CCDB_Export_21_August_2026.csv",
+    "link": "https://files.consumerfinance.gov/f/documents/CCDB_Export_21_August_2026.zip",
+    "period": "1-31 August 2026",
+    "rows": 667140,
+    "columns": 21,
+    "type": "Open data (real complaints, not synthetic)"
+  },
+  "headline": {
+    "timely_pct_all": 99.8,
+    "relief_of_closed_pct_all": 25.1,
+    "monetary_of_closed_pct_all": 0.6,
+    "explanation_only_of_closed_pct_all": 74.9,
+    "closed_all": 296002,
+    "in_progress_pct_all": 55.5,
+    "filters": {
+      "timely": "Timely response? == 'Yes' / all rows",
+      "relief_of_closed": "Company response to consumer in ['Closed with monetary relief','Closed with non-monetary relief'] / rows where Company response to consumer starts with 'Closed'"
+    }
+  },
+  "segment": {
+    "name": "Money transfer, virtual currency, or money service",
+    "complaints": 3093,
+    "closed": 2364,
+    "timely_pct": 98.6,
+    "relief_of_closed_pct": 16.3,
+    "monetary_of_closed_pct": 7.6,
+    "outcomes": {
+      "Closed with explanation": 1979,
+      "In progress": 710,
+      "Closed with non-monetary relief": 206,
+      "Closed with monetary relief": 179,
+      "Untimely response": 19
+    },
+    "filter": "Product == 'Money transfer, virtual currency, or money service'"
+  },
+  "by_product": [
+    {
+      "Product": "Credit reporting or other personal consumer reports",
+      "complaints": 619520,
+      "closed": 262103,
+      "timely_pct": 100.0,
+      "relief_of_closed_pct": 25.5
+    },
+    {
+      "Product": "Debt collection",
+      "complaints": 20398,
+      "closed": 15918,
+      "timely_pct": 97.3,
+      "relief_of_closed_pct": 28.4
+    },
+    {
+      "Product": "Credit card",
+      "complaints": 7996,
+      "closed": 5193,
+      "timely_pct": 99.8,
+      "relief_of_closed_pct": 24.8
+    },
+    {
+      "Product": "Checking or savings account",
+      "complaints": 7552,
+      "closed": 4650,
+      "timely_pct": 99.6,
+      "relief_of_closed_pct": 16.3
+    },
+    {
+      "Product": "Money transfer, virtual currency, or money service",
+      "complaints": 3093,
+      "closed": 2364,
+      "timely_pct": 98.6,
+      "relief_of_closed_pct": 16.3
+    },
+    {
+      "Product": "Mortgage",
+      "complaints": 2714,
+      "closed": 1671,
+      "timely_pct": 98.6,
+      "relief_of_closed_pct": 5.9
+    },
+    {
+      "Product": "Vehicle loan or lease",
+      "complaints": 2001,
+      "closed": 1457,
+      "timely_pct": 98.9,
+      "relief_of_closed_pct": 10.7
+    },
+    {
+      "Product": "Payday loan, title loan, personal loan, or advance loan",
+      "complaints": 1654,
+      "closed": 1283,
+      "timely_pct": 96.6,
+      "relief_of_closed_pct": 5.8
+    },
+    {
+      "Product": "Student loan",
+      "complaints": 1407,
+      "closed": 753,
+      "timely_pct": 94.0,
+      "relief_of_closed_pct": 1.7
+    },
+    {
+      "Product": "Prepaid card",
+      "complaints": 491,
+      "closed": 417,
+      "timely_pct": 92.3,
+      "relief_of_closed_pct": 23.7
+    },
+    {
+      "Product": "Debt or credit management",
+      "complaints": 314,
+      "closed": 193,
+      "timely_pct": 91.4,
+      "relief_of_closed_pct": 15.5
+    }
+  ],
+  "by_company_segment": [
+    {
+      "Company": "Paypal Holdings, Inc",
+      "complaints": 852,
+      "closed": 664,
+      "timely_pct": 100.0,
+      "relief_of_closed_pct": 47.0,
+      "monetary_of_closed_pct": 17.9
+    },
+    {
+      "Company": "Block, Inc.",
+      "complaints": 808,
+      "closed": 726,
+      "timely_pct": 99.8,
+      "relief_of_closed_pct": 0.0,
+      "monetary_of_closed_pct": 0.0
+    },
+    {
+      "Company": "JPMORGAN CHASE & CO.",
+      "complaints": 128,
+      "closed": 112,
+      "timely_pct": 100.0,
+      "relief_of_closed_pct": 8.0,
+      "monetary_of_closed_pct": 8.0
+    },
+    {
+      "Company": "Chime Financial Inc",
+      "complaints": 125,
+      "closed": 51,
+      "timely_pct": 100.0,
+      "relief_of_closed_pct": 2.0,
+      "monetary_of_closed_pct": 2.0
+    },
+    {
+      "Company": "WELLS FARGO & COMPANY",
+      "complaints": 122,
+      "closed": 80,
+      "timely_pct": 100.0,
+      "relief_of_closed_pct": 10.0,
+      "monetary_of_closed_pct": 7.5
+    },
+    {
+      "Company": "WESTERN UNION COMPANY, THE",
+      "complaints": 62,
+      "closed": 62,
+      "timely_pct": 100.0,
+      "relief_of_closed_pct": 0.0,
+      "monetary_of_closed_pct": 0.0
+    },
+    {
+      "Company": "TClub Inc",
+      "complaints": 54,
+      "closed": 48,
+      "timely_pct": 61.1,
+      "relief_of_closed_pct": 0.0,
+      "monetary_of_closed_pct": 0.0
+    },
+    {
+      "Company": "Early Warning Services, LLC",
+      "complaints": 51,
+      "closed": 51,
+      "timely_pct": 100.0,
+      "relief_of_closed_pct": 0.0,
+      "monetary_of_closed_pct": 0.0
+    },
+    {
+      "Company": "TransferWise Ltd",
+      "complaints": 40,
+      "closed": 40,
+      "timely_pct": 100.0,
+      "relief_of_closed_pct": 22.5,
+      "monetary_of_closed_pct": 22.5
+    },
+    {
+      "Company": "CITIBANK, N.A.",
+      "complaints": 38,
+      "closed": 36,
+      "timely_pct": 100.0,
+      "relief_of_closed_pct": 13.9,
+      "monetary_of_closed_pct": 8.3
+    },
+    {
+      "Company": "Payward Ventures Inc. dba Kraken",
+      "complaints": 30,
+      "closed": 30,
+      "timely_pct": 100.0,
+      "relief_of_closed_pct": 0.0,
+      "monetary_of_closed_pct": 0.0
+    }
+  ],
+  "by_issue_segment": [
+    {
+      "Issue": "Fraud or scam",
+      "closed": 603,
+      "relief_pct": 9.0,
+      "monetary_pct": 6.3
+    },
+    {
+      "Issue": "Unauthorized transactions or other transaction problem",
+      "closed": 462,
+      "relief_pct": 22.3,
+      "monetary_pct": 15.6
+    },
+    {
+      "Issue": "Other transaction problem",
+      "closed": 357,
+      "relief_pct": 12.3,
+      "monetary_pct": 6.7
+    },
+    {
+      "Issue": "Trouble accessing funds in your mobile or digital wallet",
+      "closed": 283,
+      "relief_pct": 25.8,
+      "monetary_pct": 3.9
+    },
+    {
+      "Issue": "Money was not available when promised",
+      "closed": 192,
+      "relief_pct": 12.0,
+      "monetary_pct": 7.3
+    },
+    {
+      "Issue": "Managing, opening, or closing your mobile wallet account",
+      "closed": 189,
+      "relief_pct": 22.8,
+      "monetary_pct": 1.6
+    },
+    {
+      "Issue": "Other service problem",
+      "closed": 82,
+      "relief_pct": 22.0,
+      "monetary_pct": 7.3
+    },
+    {
+      "Issue": "Confusing or missing disclosures",
+      "closed": 49,
+      "relief_pct": 16.3,
+      "monetary_pct": 4.1
+    },
+    {
+      "Issue": "Unexpected or other fees",
+      "closed": 39,
+      "relief_pct": 12.8,
+      "monetary_pct": 5.1
+    },
+    {
+      "Issue": "Problem with customer service",
+      "closed": 35,
+      "relief_pct": 11.4,
+      "monetary_pct": 5.7
+    }
+  ],
+  "by_tag_all": [
+    {
+      "Tags": "No tag",
+      "complaints": 653242,
+      "closed": 288458,
+      "relief_of_closed_pct": 25.2
+    },
+    {
+      "Tags": "Older American",
+      "complaints": 4537,
+      "closed": 2595,
+      "relief_of_closed_pct": 19.9
+    },
+    {
+      "Tags": "Older American, Servicemember",
+      "complaints": 814,
+      "closed": 481,
+      "relief_of_closed_pct": 18.3
+    },
+    {
+      "Tags": "Servicemember",
+      "complaints": 8547,
+      "closed": 4468,
+      "relief_of_closed_pct": 18.6
+    }
+  ],
+  "by_channel_all": [
+    {
+      "Submitted via": "Phone",
+      "complaints": 1241,
+      "closed": 744,
+      "relief_of_closed_pct": 17.2
+    },
+    {
+      "Submitted via": "Postal mail",
+      "complaints": 515,
+      "closed": 288,
+      "relief_of_closed_pct": 16.7
+    },
+    {
+      "Submitted via": "Referral",
+      "complaints": 1006,
+      "closed": 610,
+      "relief_of_closed_pct": 13.6
+    },
+    {
+      "Submitted via": "Web",
+      "complaints": 664378,
+      "closed": 294360,
+      "relief_of_closed_pct": 25.1
+    }
+  ],
+  "findings": {
+    "F1_timely_all": 99.8,
+    "F2_relief_of_closed_all": 25.1,
+    "F2_monetary_of_closed_all": 0.6,
+    "F2_explanation_only_of_closed_all": 74.9,
+    "F3_in_progress_share": 55.5,
+    "F3_relief_of_all_rows": 11.1,
+    "F4_credit_reporting_share": 92.9,
+    "F4_relief_of_closed_excl_credit_reporting": 21.9,
+    "F4_relief_of_closed_segment": 16.3,
+    "F4_timely_segment": 98.6,
+    "F8_chose_not_to_respond_publicly_pct": 18.2,
+    "F8_narratives_published": 1
+  },
+  "prep_steps": [
+    {
+      "step": "Start: full file",
+      "rows_before": 667140,
+      "rows_after": 667140,
+      "note": "Nothing removed"
+    },
+    {
+      "step": "Check duplicate Complaint IDs",
+      "rows_before": 667140,
+      "rows_after": 667140,
+      "note": "0 duplicates found"
+    },
+    {
+      "step": "Add flags: timely, closed, relief, monetary, explanation_only",
+      "rows_before": 667140,
+      "rows_after": 667140,
+      "note": "No rows removed"
+    },
+    {
+      "step": "Keep closed complaints (for fix rates only)",
+      "rows_before": 667140,
+      "rows_after": 296002,
+      "note": "In progress / Untimely have no outcome yet"
+    },
+    {
+      "step": "Segment: money transfer / payment apps (all)",
+      "rows_before": 667140,
+      "rows_after": 3093,
+      "note": "Product filter"
+    },
+    {
+      "step": "Segment: closed complaints",
+      "rows_before": 3093,
+      "rows_after": 2364,
+      "note": "Closed only"
+    }
+  ]
+}
