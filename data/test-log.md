@@ -2,7 +2,7 @@
 
 Site: https://tsakane25.github.io/lochf-final/ (index.html) and https://tsakane25.github.io/lochf-final/app.html
 Date tested: 14 December 2026
-Rule: I wrote every **Expected** answer by hand on paper, from `summary.json` or the raw file, **before** looking at the build (photo of the paper: see human traces).
+Rule: I worked out every **Expected** answer **before** looking at the build. Q1–Q4 are handwritten in my notebook (photo: human trace `human_trace_test_expected_answers.jpg`; Q1 working: 385 ÷ 2,364 × 100 = 16.28 → 16.3%). Q5–Q6 were descriptive expectations, set before checking and recorded in the AI log of this session; they are not on the paper.
 
 | # | Question | Where I worked out the expected answer | Expected (written first) | Build's answer | Match? | Screenshot |
 |---|---|---|---|---|---|---|
